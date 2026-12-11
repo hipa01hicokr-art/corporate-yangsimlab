@@ -1,6 +1,6 @@
 # 양심보험연구소 기업보험 (corporate.yangsimlab.com) — 전체 본문
 
-> 이 파일은 AI가 사이트 내용을 정확히 인용하도록 모든 페이지의 본문을 한곳에 모은 것입니다. 요약 안내는 https://corporate.yangsimlab.com/llms.txt 를 보세요. (2026-12-06 기준)
+> 이 파일은 AI가 사이트 내용을 정확히 인용하도록 모든 페이지의 본문을 한곳에 모은 것입니다. 요약 안내는 https://corporate.yangsimlab.com/llms.txt 를 보세요. (2026-12-11 기준)
 
 ---
 
@@ -486,7 +486,7 @@ URL: https://corporate.yangsimlab.com/columns/group-accident/
 ※ 산재보험과 단체상해보험, 사용자배상책임의 관계를 일반적으로 설명한 글입니다. 구체적인 담보와 수익자 지정, 동의 절차는 계약 조건과 관련 법령, 사내 규정에 따라 달라질 수 있습니다.
 기업의 인적 위험이 전체 지도에서 어디인지 보고 싶다면 기업보험
 현장 인력이 많은 공사의 위험이 궁금하다면 건설공사보험
-직원이 아닌 제3자가 다친 사고가 궁금하다면 영업배상책임보험
+중대재해로 회사가 지는 배상 책임이 궁금하다면 기업중대사고배상책임보험
 임원 개인에게 돌아오는 배상 책임이 궁금하다면 임원배상책임보험
 직원 사고에서 산재보험 다음의 회사 책임이 궁금하다면 사용자배상책임보험
 우리 회사 단체상해,
@@ -1498,7 +1498,7 @@ URL: https://corporate.yangsimlab.com/columns/directors-officers-liability/
 ## 개인정보보호배상책임보험
 
 URL: https://corporate.yangsimlab.com/columns/privacy-liability/
-수정일: 2026-11-14
+수정일: 2026-12-11
 요약: 개인정보보호배상책임보험, 매출액 10억원·정보주체 1만명 가입 대상 기준과 유출 때 회사의 배상 구조, 통지 의무와 증권 점검표를 정리했습니다.
 
 전문가 칼럼 · 개인정보 의무
@@ -1549,7 +1549,7 @@ URL: https://corporate.yangsimlab.com/columns/privacy-liability/
 ## 사이버보험
 
 URL: https://corporate.yangsimlab.com/columns/cyber-insurance/
-수정일: 2026-11-14
+수정일: 2026-12-11
 요약: 사이버보험, 해킹·랜섬웨어로 회사가 입는 조사·복구 비용과 영업 중단 손실, 외부 배상을 나눠 보고 대기 조건과 외주 시스템 범위를 정리했습니다.
 
 전문가 칼럼 · 해킹·랜섬웨어
@@ -1605,7 +1605,7 @@ URL: https://corporate.yangsimlab.com/columns/cyber-insurance/
 ## 사용자배상책임보험
 
 URL: https://corporate.yangsimlab.com/columns/employers-liability/
-수정일: 2026-11-14
+수정일: 2026-12-11
 요약: 사용자배상책임보험, 산재보험 급여를 넘어 회사에 남는 위자료·소득 차액 배상과 산재보험법 제80조의 관계, 단체상해보험과의 차이를 정리했습니다.
 
 전문가 칼럼 · 산재 초과 손해
@@ -1657,7 +1657,7 @@ URL: https://corporate.yangsimlab.com/columns/employers-liability/
 ## 주차장배상책임보험
 
 URL: https://corporate.yangsimlab.com/columns/parking-liability/
-수정일: 2026-11-21
+수정일: 2026-12-11
 요약: 주차장배상책임보험, 기계식주차장 20대 이상 의무 기준과 사망 1억5천만원·물적 1억원 한도, 가입 기한과 14일 내 제출, 발렛 담보 확인법을 정리했습니다.
 
 전문가 칼럼 · 기계식주차장 의무
@@ -1713,7 +1713,7 @@ URL: https://corporate.yangsimlab.com/columns/parking-liability/
 ## 기업중대사고배상책임보험
 
 URL: https://corporate.yangsimlab.com/columns/serious-accident-liability/
-수정일: 2026-12-04
+수정일: 2026-12-11
 요약: 기업중대사고배상책임보험은 중대재해처벌법상 손해배상을 대비합니다. 적용 대상, 손해액 5배 배상 조항, 보험이 대신할 수 없는 벌금을 정리했습니다.
 
 전문가 칼럼 · 중대재해처벌법 배상
@@ -1769,7 +1769,7 @@ URL: https://corporate.yangsimlab.com/about/
 양심보험연구소 대표
 기업보험 전문가 노영규
 노영규는 22년 동안 손해보험 현장에서 일해 온 화재보험 전문가로, 이 사이트에서는 화재를 넘어 기업이 마주하는 여러 위험을 다룹니다. 공사 현장, 납품한 제품, 임직원, 여러 사업장의 재산을 하나의 위험 목록으로 정리하고 겹치거나 빈 담보를 찾습니다.
-작성 노영규 · 양심보험연구소 대표 · 손해보험 22년 · 2026년 12월 10일 업데이트
+작성 노영규 · 양심보험연구소 대표 · 손해보험 22년 · 2026년 12월 11일 업데이트
 기업 상담에서 먼저 보는 네 가지
 계약서가 요구하는 보험
 발주처·거래처 계약서에 적힌 보험 가입 조건과 한도를 먼저 확인하고 증명서 발급 일정까지 맞춥니다.
